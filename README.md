@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://jatinvats.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=700&size=24&duration=2800&pause=900&color=D2FF00&background=282C2000&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+hold+up+in+the+real+world.;Voice+AI+%C2%B7+LLM+tools+%C2%B7+guardrails+%26+evals;3%C3%97+hackathon+winner+in+2026+%F0%9F%8F%86;Full-stack%3A+TypeScript%2C+Node%2C+Next.js%2C+Postgres" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=700&size=24&duration=2800&pause=900&color=D2FF00&background=282C2000&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+hold+up+in+the+real+world.;Voice+AI+%C2%B7+LLM+tools+%C2%B7+guardrails+%26+evals;4%C3%97+hackathon+winner+in+2026+%F0%9F%8F%86;Full-stack%3A+TypeScript%2C+Node%2C+Next.js%2C+Postgres" alt="Typing intro">
   </a>
 </p>
 
@@ -44,6 +44,13 @@ I'm **Jatin**, an AI engineer who ships **LLM agents end to end**: tool calling,
       <img src="https://jatinvats.com/assets/wins/easyev-team.webp" alt="Team CodeHackers with the EchoSphere 2026 trophy and cheque" width="100%"><br>
       <b>🥇 1st prize, Agora EchoSphere · $1,100</b><br>
       <sub>Microsoft Office, Gurugram · 6,000+ participants · 1,500+ teams · <a href="https://github.com/shhhivam12/easyev">EasyEV</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/jatinvats123/crewarcade"><img src="assets/crewarcade-nexconn-2nd.jpg" alt="CrewArcade: your friends plus 3 AI agents make a game in one chat, built on Nexconn Chat" width="70%"></a><br>
+      <b>🥈 2nd place, Nexconn Build Challenge 2026 · $1,250</b><br>
+      <sub>solo, with <a href="https://github.com/jatinvats123/crewarcade">CrewArcade</a> · 3 AI agents plan, build and playtest a game in a group chat · <a href="https://reskilll.com/hack/nexconn/#winners">results</a></sub>
     </td>
   </tr>
 </table>
